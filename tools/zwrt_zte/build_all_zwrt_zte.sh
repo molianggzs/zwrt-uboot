@@ -84,7 +84,7 @@ print("zx279132" if "132" in slug else "zx279133")
     uimg="${OUT_DIR}/${soc}-probe-uboot2026.10-g${GIT_REV}.uimg"
     label="${soc} PROBE-RO g${GIT_REV}"
   elif [[ "${slug}" == *_probe ]]; then
-    uimg="${OUT_DIR}/${base_slug}-${soc}-probe-ro-uboot2026.10-g${GIT_REV}.uimg"
+    uimg="${OUT_DIR}/probe-${base_slug}-${soc}-probe-ro-uboot2026.10-g${GIT_REV}.uimg"
     label="${base_slug} PROBE-RO g${GIT_REV}"
   else
     soc_upper="$(printf '%s' "${soc}" | tr '[:lower:]' '[:upper:]')"
